@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Composer dependencies
+/vendor/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+
+# Build output
+/dist/
+build/
+public/build/
+
+# XAMPP specific
+xamppfiles/
+
+# Misc
+*.bak
+*.tmp
+*.swp
